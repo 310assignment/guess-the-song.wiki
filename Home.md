@@ -14,7 +14,7 @@ Guess The Song (Guessify) is a web game where users try to guess the song thatâ€
 2. Install dependencies
 3. Set up environment variables
 
-More Details in [README](https://github.com/310assignment/guess-the-song/blob/main/README.md)
+Detailed Installation steps in [README](https://github.com/310assignment/guess-the-song/blob/main/README.md)
 
 ## Usage Guide
 
