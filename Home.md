@@ -18,13 +18,18 @@ Detailed Installation steps in [README](https://github.com/310assignment/guess-t
 
 ## Usage Guide
 ### Running Locally
-1. Start the backend server
-- cd server
-- npm run dev
+1. **Start the backend server**
+   ```bash
+   cd server
+   npm run dev
+   ```
 
-2. Start the frontend (in another terminal)
-- cd client
-- npm start
+2. **Start the frontend (in another terminal)**
+   ```bash
+   cd client
+   npm start
+   ```
 
-3. Open your browser Navigate to http://localhost:3000
+3. **Open your browser**
+   Navigate to `http://localhost:3000`
 
