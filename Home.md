@@ -17,5 +17,14 @@ Guess The Song (Guessify) is a web game where users try to guess the song thatâ€
 Detailed Installation steps in [README](https://github.com/310assignment/guess-the-song/blob/main/README.md)
 
 ## Usage Guide
+### Running Locally
+1. Start the backend server
+- cd server
+- npm run dev
 
+2. Start the frontend (in another terminal)
+- cd client
+- npm start
+
+3. Open your browser Navigate to http://localhost:3000
 
