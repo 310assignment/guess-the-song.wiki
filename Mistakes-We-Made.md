@@ -10,7 +10,7 @@ Lesson Learned:
 Always double-check the merge option before completing a pull request.
 In the future, we will use “Squash and Merge” consistently to keep the main branch history clean.
 
-## Initial Commits
+## Bad Headers for Initial Pull Requests
 
 Some of our initial commits do not include the tag ([FEATURE], [FIX] or [DOC].
 
@@ -21,3 +21,18 @@ Filled out contributing guidelines.
 
 This was caused due to just forgetting to add the tag in the header as we were not used to committing in this format.
 No functional issues were caused due to this but the history does not look clean as the two commits above do not follow the format of the rest of the headers.
+
+## Issues for Initial documentation
+
+We did not create issues to track the creation of initial documentation.
+We did not realize the importance of creating issues which now we know - keeping records, shows clear accountability, and progress tracking.
+
+As we started to develop the actual project, we created issues which made it easier and clearer for us to go through the project.
+
+
+## Did not use Custom Issue Templates
+
+We did not realize that we were supposed to use custom issue templates when creating issues.
+After realizing we added custom issue templates and added issues for the second part of this project.
+
+
