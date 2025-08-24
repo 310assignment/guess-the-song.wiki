@@ -1,4 +1,4 @@
-1. Merge without Squash
+## Merge without Squash
 
 During development, one pull request was merged into main using the regular merge option instead of “Squash and Merge.” This resulted in multiple individual commits being added to the main branch rather than a single squashed commit.
 
@@ -10,7 +10,7 @@ Lesson Learned:
 Always double-check the merge option before completing a pull request.
 In the future, we will use “Squash and Merge” consistently to keep the main branch history clean.
 
-2. Initial Commits
+## Initial Commits
 
 Some of our initial commits do not include the tag ([FEATURE], [FIX] or [DOC].
 
