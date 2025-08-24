@@ -21,14 +21,14 @@ Lucas Jung - [lucasjung2004](https://github.com/lucasjung2004)
 
 ## Contributions
 
-Andrew Jeon - 
+Andrew Jeon - Front-end for Landing Page, Enter/Create Room page, Correct/Incorret Logic, Settings component/SettingsPage, Contributing Guidelines
 
-Caleb Jung - 
+Caleb Jung - Frontend for Score round, Multiple choice component, Game header (timer, rounds, title, and invite code), Code of Conduct
 
 Eddie Kim - 
 
 Jaeha Chang - UI mock up, Timer & Round logic implementation, Wiki
 
-Kevin Kim - 
+Kevin Kim - UNI mock up, Volume controller implementation, Unit test code, Readme file
 
-Lucas Jung - 
+Lucas Jung - Front end for Scoreboard, Scoring logic, Leaderboard/end game screen, Initial Issues
