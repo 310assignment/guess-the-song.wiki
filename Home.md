@@ -19,5 +19,16 @@ Kevin Kim - [kkim985](https://github.com/kkim985)
 
 Lucas Jung - [lucasjung2004](https://github.com/lucasjung2004)
 
+## Contributions
 
+Andrew Jeon - 
 
+Caleb Jung - 
+
+Eddie Kim - 
+
+Jaeha Chang - UI mock up, Timer & Round logic implementation, Wiki
+
+Kevin Kim - 
+
+Lucas Jung - 
