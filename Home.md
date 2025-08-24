@@ -5,5 +5,19 @@ Guess The Song (Guessify) is a web game where users try to guess the song thatâ€
 
 Read our [README](https://github.com/310assignment/guess-the-song/blob/main/README.md) for more information about project.
 
+## Team
+
+Andrew Jeon - [Seungman6725](https://github.com/Seungman6725)
+
+Caleb Jung - [Cj5822](https://github.com/Cj5822)
+
+Eddie Kim - [hkim807](https://github.com/hkim807)
+
+Jaeha Chang - [jcha513](https://github.com/jcha513)
+
+Kevin Kim - [kkim985](https://github.com/kkim985)
+
+Lucas Jung - [lucasjung2004](https://github.com/lucasjung2004)
+
 
 
