@@ -7,21 +7,21 @@ Read our [README](https://github.com/310assignment/guess-the-song/blob/main/READ
 
 ## Team
 
-Andrew Jeon - [Seungman6725](https://github.com/Seungman6725)
+Andrew Jeon (ajeo563) - [Seungman6725](https://github.com/Seungman6725)
 
-Caleb Jung - [Cj5822](https://github.com/Cj5822)
+Caleb Jung (cjun818) - [Cj5822](https://github.com/Cj5822)
 
-Eddie Kim - [hkim807](https://github.com/hkim807)
+Eddie Kim (hkim807) - [hkim807](https://github.com/hkim807)
 
-Jaeha Chang - [jcha513](https://github.com/jcha513)
+Jaeha Chang (jcha513) - [jcha513](https://github.com/jcha513)
 
-Kevin Kim - [kkim985](https://github.com/kkim985)
+Kevin Kim (kkim985) - [kkim985](https://github.com/kkim985)
 
-Lucas Jung - [lucasjung2004](https://github.com/lucasjung2004)
+Lucas Jung (ljun123) - [lucasjung2004](https://github.com/lucasjung2004)
 
 ## Contributions
 
-Andrew Jeon - Front-end for Landing Page, Enter/Create Room page, Correct/Incorret Logic, Settings component/SettingsPage, Contributing Guidelines
+Andrew Jeon - Front-end for Landing Page, Enter/Create Room page, Correct/Incorrect Logic, Settings component/SettingsPage, Contributing Guidelines
 
 Caleb Jung - Frontend for Score round, Multiple choice component, Game header (timer, rounds, title, and invite code), Code of Conduct
 
