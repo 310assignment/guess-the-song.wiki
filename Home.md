@@ -25,7 +25,7 @@ Andrew Jeon - Front-end for Landing Page, Enter/Create Room page, Correct/Incorr
 
 Caleb Jung - Frontend for Score round, Multiple choice component, Game header (timer, rounds, title, and invite code), Code of Conduct
 
-Eddie Kim - 
+Eddie Kim - Deezer API, Song caching & playback, backend server, initial project structure
 
 Jaeha Chang - UI mock up, Timer & Round logic implementation, Wiki
 
