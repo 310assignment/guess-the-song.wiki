@@ -49,7 +49,7 @@ Seerat Kaur (sman833) - [seeratkawr](https://github.com/seeratkawr)
 
 ## A2 Contributions
 
-Anna Chibel - 
+Anna Chibel - Implementing Multiplayer mode using IP addresses, adding Socket Io, Developed Waiting Room, Developed Final Leaderboard 
 
 Aye Thu - Bug fixing, refactoring, documentation
 
