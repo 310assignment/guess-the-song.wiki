@@ -53,7 +53,7 @@ Anna Chibel -
 
 Aye Thu - Bug fixing, refactoring, documentation
 
-Ivory Huang -
+Ivory Huang - Avatar customisation, bug fixing
 
 Jayde Lal - Additional game modes, refactoring, frontend and backend testing
 
