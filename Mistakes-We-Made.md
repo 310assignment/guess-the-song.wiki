@@ -35,4 +35,6 @@ As we started to develop the actual project, we created issues which made it eas
 We did not realize that we were supposed to use custom issue templates when creating issues.
 After realizing we added custom issue templates and added issues for the second part of this project.
 
+## A2 Mistakes
 
+Following A1 feedback, we often used the regular merge option rather than the required "Squash and Merge" option. Following this feedback, during A2, we made an effort to ensure our pull requests were "squashed and merged," however, a couple of our pull requests were mistakenly merged using the regular merge option method.
