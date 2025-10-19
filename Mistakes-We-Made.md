@@ -37,4 +37,4 @@ After realizing we added custom issue templates and added issues for the second 
 
 ## A2 Mistakes
 
-Following A1 feedback, we often used the regular merge option rather than the required "Squash and Merge" option. Following this feedback, during A2, we made an effort to ensure our pull requests were "squashed and merged," however, a couple of our pull requests were mistakenly merged using the regular merge option method.
+Following A1 feedback, we often used the regular merge option rather than the required "Squash and Merge" option. Following this feedback, during A2, we made an effort to ensure our pull requests were "squashed and merged," however, a couple of our pull requests were mistakenly merged using the regular merge option method. We learned to always double-check before merging a pull request to keep our main branch history clean.
