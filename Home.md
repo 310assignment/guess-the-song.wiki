@@ -59,4 +59,4 @@ Jayde Lal - Additional game modes, refactoring, frontend and backend testing
 
 Rebecca Ngan - Bug fixing, refactoring, and introducing multiple genres to the game
 
-Seerat Kaur -
+Seerat Kaur - Bug fixing, UI/frontend updates, leaving game functionality
