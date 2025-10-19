@@ -51,7 +51,7 @@ Seerat Kaur (sman833) - [seeratkawr](https://github.com/seeratkawr)
 
 Anna Chibel - 
 
-Aye Thu -
+Aye Thu - Bug fixing, refactoring, documentation
 
 Ivory Huang -
 
