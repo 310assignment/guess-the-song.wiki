@@ -46,3 +46,5 @@ To improve the readability and maintainability of the code, we decided the best 
 A game mode we implemented were the “Quick Guess” modes, involving listening to a snippet of a song for a certain amount of time then having to guess. Since the only thing changing in the variations of this mode was the duration of time, the refactor was proven to be beneficial. We only had to distinguish between the times once, and then we were able to encapsulate all the logic into only a few functions. This highlighted the strength of our new architecture.
 
 This game mode also required a lot of reusing of the multiple-choice logic. Having the utility functions allowed us to reuse these functions, rather than having to write the same function multiple times. This showed that the modularity of our architecture had been improved.
+
+It is now also easier to add new playlists to the game, so it doesn't feel as repetitive to play.
