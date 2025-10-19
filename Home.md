@@ -5,7 +5,7 @@ Guess The Song (Guessify) is a web game where users try to guess the song thatâ€
 
 Read our [README](https://github.com/310assignment/guess-the-song/blob/main/README.md) for more information about project.
 
-## Team
+## A1 Team
 
 Andrew Jeon (ajeo563) - [Seungman6725](https://github.com/Seungman6725)
 
@@ -19,7 +19,7 @@ Kevin Kim (kkim985) - [kkim985](https://github.com/kkim985)
 
 Lucas Jung (ljun123) - [lucasjung2004](https://github.com/lucasjung2004)
 
-## Contributions
+## A1 Contributions
 
 Andrew Jeon - Front-end for Landing Page, Enter/Create Room page, Correct/Incorrect Logic, Settings component/SettingsPage, Contributing Guidelines
 
@@ -32,3 +32,31 @@ Jaeha Chang - UI mock up, Timer & Round logic implementation, Wiki
 Kevin Kim - UNI mock up, Volume controller implementation, Unit test code, Readme file
 
 Lucas Jung - Front end for Scoreboard, Scoring logic, Leaderboard/end game screen, Initial Issues
+
+## A2 Team
+
+Anna Chibel (achi359) - [AnnaChibel](https://github.com/AnnaChibel)
+
+Aye Thu (athu157) - [ayepricots](https://github.com/ayepricots)
+
+Ivory Huang (thua238) - [ivoha](https://github.com/ivoha)
+
+Jayde Lal (jlal056) - [jaydelal13](https://github.com/jaydelal13)
+
+Rebecca Ngan (rnga701) - [becky-n](https://github.com/becky-n)
+
+Seerat Kaur (sman833) - [seeratkawr](https://github.com/seeratkawr)
+
+## A2 Contributions
+
+Anna Chibel - 
+
+Aye Thu -
+
+Ivory Huang -
+
+Jayde Lal - Additional game modes, refactoring, frontend and backend testing
+
+Rebecca Ngan -
+
+Seerat Kaur -
